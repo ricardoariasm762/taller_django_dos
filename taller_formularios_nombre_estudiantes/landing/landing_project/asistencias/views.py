@@ -1,6 +1,9 @@
 from django.shortcuts import render, redirect
 from .forms import AsistenciaForm
 
+def index_redirect(request):
+    return redirect('asistencia:registrar')
+
 def registrar_asistencia(request):
     if request.method == 'POST':
         form = AsistenciaForm(request.POST)

@@ -1,6 +1,9 @@
 from django.shortcuts import render, redirect
 from .forms import SolicitudForm
 
+def index_redirect(request):
+    return redirect('solicitudes:nueva')
+
 def nueva_solicitud(request):
     if request.method == 'POST':
         form = SolicitudForm(request.POST, request.FILES)
