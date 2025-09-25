@@ -1,0 +1,13 @@
+{% load static %}
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Enviar Solicitud</title></head>
+<body>
+  <h1>Formulario de Solicitud</h1>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Enviar solicitud</button>
+  </form>
+</body>
+</html>
